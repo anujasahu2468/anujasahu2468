@@ -1,6 +1,6 @@
 # Hi, I'm Anuja 👋
 
-Software Engineer at **Nearmap** (formerly itel), building full-stack features across Angular, .NET and Azure. I like work where good engineering turns into business results, like reliable batch processing, clean data and logs you can actually trust.
+Software Engineer I at **Nearmap** (formerly itel), building full-stack features across Angular, .NET and Azure. I like work where good engineering turns into business results, like reliable batch processing, clean data and logs you can actually trust.
 
 ## What I'm working on
 
@@ -21,6 +21,7 @@ Software Engineer at **Nearmap** (formerly itel), building full-stack features a
 | Project | What it is | Stack |
 | --- | --- | --- |
 | [LinkedIn Post Studio](https://github.com/anujasahu2468/LinkedIn_Post_Image_Generator) | Writes LinkedIn posts in 3 languages and generates a matching visual | Python, Streamlit, Gemini, Imagen, LangChain |
+| [Strong Point Company Website](https://bright-pavlova-860477.netlify.app/) | Live website for client Strong Point, co-built with a team; I focused on the React frontend and contributed to the Django backend and APIs | React, JavaScript, Python, Django, Netlify |
 
 ## Certifications
 
