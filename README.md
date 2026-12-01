@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Anuja 👋
 
-<!--
-**anujasahu2468/anujasahu2468** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer I at **Nearmap** (formerly itel), building full-stack features across Angular, .NET and Azure. I like work where good engineering turns into business results, like reliable batch processing, clean data and logs you can actually trust.
 
-Here are some ideas to get you started:
+## What I'm working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **AR Payment Links:** a full-stack tool so accounts receivable can batch-send hundreds of payment links and get replies back from vendors and adjusters, aimed at the ~$100K a month lost to missed follow-ups. Built across 6 services: Angular/NgRx, GraphQL, SQL Server, a background worker, and payment and email APIs.
+- **Platform upgrades:** moved 3 services to .NET 10 and OpenTelemetry, and caught a config gap that was silently dropping logs from Azure.
+- **Generative AI side projects** with Gemini, Imagen and LangChain.
+
+## Tech I use
+
+**Languages:** C#, TypeScript, JavaScript, Python, Java, SQL, KQL
+**Frontend:** Angular, NgRx, React, Material UI
+**Backend:** .NET, REST APIs, GraphQL/Apollo, Django, Spring Boot
+**Cloud & data:** Azure, Azure DevOps, Application Insights, OpenTelemetry, SQL Server, PostgreSQL
+**AI:** Gemini, Imagen, LangChain, Streamlit
+
+## Featured projects
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [LinkedIn Post Studio](https://github.com/anujasahu2468/LinkedIn_Post_Image_Generator) | Writes LinkedIn posts in 3 languages and generates a matching visual | Python, Streamlit, Gemini, Imagen, LangChain |
+
+## Certifications
+
+Microsoft Certified: Azure Fundamentals · AWS Certified Cloud Practitioner · Azure AI Fundamentals (in progress)
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/anujasahu/) · anujasahu2468@gmail.com
