@@ -1,6 +1,6 @@
 # Hi, I'm Anuja 👋
 
-Software Engineer at **Nearmap** (formerly itel), building full-stack features across Angular, .NET and Azure. I like work where good engineering turns into business results, like reliable batch processing, clean data and logs you can actually trust.
+Software Engineer at **Nearmap** (formerly itel), building full-stack features across Angular, .NET and Azure. II like work where good engineering turns into business results, like tools that save understaffed teams hours of manual work, fixes that stick, and systems you can see into when something breaks.
 
 ## What I'm working on
 
