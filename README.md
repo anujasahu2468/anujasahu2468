@@ -2,10 +2,9 @@
 
 Software Engineer at **Nearmap** (formerly itel), building full-stack features across Angular, .NET and Azure. I like work where good engineering turns into business results, like tools that save understaffed teams hours of manual work, fixes that stick, and systems you can see into when something breaks.
 
-## What I'm working on
+## What I'm working on at Nearmap
 
-- **AR Payment Links:** a full-stack tool so accounts receivable can batch-send hundreds of payment links and get replies back from vendors and adjusters, aimed at the ~$100K a month lost to missed follow-ups. Built across 6 services: Angular/NgRx, GraphQL, SQL Server, a background worker, and payment and email APIs.
-- **Platform upgrades:** moved 3 services to .NET 10 and OpenTelemetry, and caught a config gap that was silently dropping logs from Azure.
+- **AR Payment Links:** a full-stack tool so Accounts Receivable (AR) can batch-send hundreds of payment links and get replies back from vendors/adjusters. Aimed at saving the ~$100K a month lost to missed follow-ups. Built across 6 services: Angular/NgRx, GraphQL, SQL Server, a background worker, and payment and email APIs.
 - **Generative AI side projects** with Gemini, Imagen and LangChain.
 
 ## Tech I use
@@ -20,12 +19,12 @@ Software Engineer at **Nearmap** (formerly itel), building full-stack features a
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [LinkedIn Post Studio](https://github.com/anujasahu2468/LinkedIn_Post_Image_Generator) | Writes LinkedIn posts in 3 languages and generates a matching visual | Python, Streamlit, Gemini, Imagen, LangChain |
+| [LinkedIn Post Generator](https://github.com/anujasahu2468/LinkedIn_Post_Image_Generator) | Writes LinkedIn posts in 3 languages and generates a matching visual | Python, Streamlit, Gemini, Imagen, LangChain |
 | [Strong Point Company Website](https://bright-pavlova-860477.netlify.app/) | Live website for client Strong Point, co-built with a team; I focused on the React frontend and contributed to the Django backend and APIs | React, JavaScript, Python, Django, Netlify |
 
 ## Certifications
 
-Microsoft Certified: Azure Fundamentals · AWS Certified Cloud Practitioner · Azure AI Fundamentals (in progress)
+Microsoft Certified: Azure Fundamentals · AWS Certified Cloud Practitioner · Azure AI Apps and Agents Developer Associate (in progress)
 
 ## Connect
 
